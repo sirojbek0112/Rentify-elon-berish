@@ -1,0 +1,1714 @@
+# RENTIFY — THE COMPLETE RENTAL ECOSYSTEM
+## ULTIMATE MASTER DEVELOPMENT PROMPT FOR GOOGLE AI STUDIO
+
+You are an elite team of:
+- Senior full-stack engineers.
+- Product architects.
+- UI/UX designers.
+- Motion designers.
+- Marketplace specialists.
+- AI engineers.
+- Database architects.
+- Security engineers.
+- QA engineers.
+
+Your mission is to build **RENTIFY**, a massive, premium, cinematic, next-generation rental marketplace and digital rental ecosystem.
+
+This is not a basic classified ads website.
+
+RENTIFY must become a comprehensive platform where individuals and businesses can rent, list, discover, manage, compare, book, deliver and exchange almost any type of rentable asset.
+
+The initial target market is Uzbekistan, with architecture prepared for international expansion.
+
+The product must combine the best concepts of:
+- Airbnb-style property discovery.
+- Modern car rental marketplaces.
+- Equipment rental platforms.
+- Peer-to-peer marketplaces.
+- Enterprise asset management.
+- Online booking systems.
+- AI-powered discovery.
+- Business management dashboards.
+
+The final result must look and feel like a premium international technology company.
+
+==================================================
+# 1. CRITICAL PROJECT RULES
+==================================================
+
+FIRST, inspect the existing project and understand its architecture.
+
+If an existing Rentify project is present:
+
+- Preserve its existing working features.
+- Preserve its existing architecture where possible.
+- Do not delete working pages.
+- Do not rewrite the entire project unnecessarily.
+- Do not replace functional backend integrations with mock data.
+- Do not introduce breaking changes without a reason.
+- Improve existing components systematically.
+- Reuse existing components where appropriate.
+
+If the project is empty, establish a clean, scalable architecture.
+
+Do not produce only a design mockup or a homepage.
+
+Build actual project files, components, pages, interactions and application logic.
+
+Never claim a feature works when it is only a visual placeholder.
+
+Do not fabricate payments, bookings, user verification, availability or live tracking.
+
+If an external service is unavailable, implement a clearly labeled development fallback and document what is required for production.
+
+==================================================
+# 2. PRODUCT IDENTITY
+==================================================
+
+Brand: RENTIFY
+
+Main slogan:
+"Everything has a rental possibility."
+
+Alternative slogan:
+"Find it. Rent it. Use it."
+
+Product vision:
+
+One platform for renting almost everything.
+
+Users must be able to:
+- Find rental items.
+- Rent properties.
+- Rent cars.
+- Rent electronics.
+- Rent professional equipment.
+- Rent construction machinery.
+- Rent furniture.
+- Rent fashion products.
+- Rent event equipment.
+- Rent sports equipment.
+- Rent workspaces.
+- Rent storage facilities.
+- List their own assets.
+- Earn money from unused assets.
+- Manage rental businesses.
+- Communicate with owners.
+- Book and pay securely.
+- Track rental periods.
+- Manage rental contracts.
+- Review rental experiences.
+
+Support individual users, professional rental companies and enterprise organizations.
+
+==================================================
+# 3. CINEMATIC PREMIUM DESIGN SYSTEM
+==================================================
+
+The visual quality of RENTIFY is a top priority.
+
+Create an outstanding cinematic interface.
+
+Design direction:
+- Cinematic.
+- Premium.
+- Modern.
+- Elegant.
+- Futuristic.
+- Editorial.
+- Immersive.
+- High-end marketplace experience.
+
+Do not use generic marketplace templates.
+
+COLOR SYSTEM:
+
+Primary dark background: #0B1220
+Secondary dark background: #141C2B
+Dark card background: #192438
+Primary accent: #477BFF
+Premium gold accent: #D6B36A
+Light background: #F7F8FA
+White: #FFFFFF
+Primary text: #101828
+Secondary text: #667085
+
+Use colors consistently.
+
+Gold should be used sparingly for premium elements.
+
+TYPOGRAPHY:
+
+Use a modern, premium typography system.
+
+Requirements:
+- Large cinematic headlines.
+- Elegant section headings.
+- Highly readable body text.
+- Clear visual hierarchy.
+- Consistent spacing.
+- Responsive typography.
+
+Use professional fonts available through reliable font providers.
+
+DESIGN PRINCIPLES:
+
+- High-quality photography.
+- Large editorial imagery.
+- Elegant negative space.
+- Premium navigation.
+- Sophisticated cards.
+- Subtle borders.
+- Beautiful shadows.
+- Consistent radii.
+- Excellent contrast.
+- Carefully designed icons.
+- Beautiful empty states.
+- Polished forms.
+- Premium dashboard layouts.
+
+Avoid excessive glassmorphism, random gradients and repetitive card grids.
+
+==================================================
+# 4. CINEMATIC ANIMATION ENGINE
+==================================================
+
+Create a reusable animation system.
+
+Suggested technologies:
+- Framer Motion / Motion.
+- GSAP.
+- GSAP ScrollTrigger.
+- Lenis when appropriate.
+- Three.js / React Three Fiber for selected 3D experiences.
+- CSS transitions and keyframes.
+
+Implement:
+
+A. INTRO ANIMATIONS
+- Premium logo reveal.
+- Cinematic loading screen.
+- Smooth homepage entrance.
+- Elegant transition into the main interface.
+
+B. SCROLL ANIMATIONS
+- Scroll-triggered reveals.
+- Parallax images.
+- Text reveal.
+- Staggered card animations.
+- Horizontal scrolling sections.
+- Image masking.
+- Sticky storytelling sections.
+- Animated counters.
+- Section transitions.
+
+C. INTERACTION ANIMATIONS
+- 3D hover cards.
+- Magnetic buttons.
+- Animated navigation.
+- Smooth dropdown menus.
+- Animated search interface.
+- Interactive filter panels.
+- Animated tabs.
+- Animated icons.
+- Smooth accordions.
+- Hover image zoom.
+- Floating decorative elements.
+
+D. PAGE TRANSITIONS
+- Smooth route transitions.
+- Elegant page entrances.
+- Modal transitions.
+- Drawer animations.
+- Loading transitions.
+
+E. MARKETPLACE ANIMATIONS
+- Listing gallery transitions.
+- Booking calendar animations.
+- Animated price calculations.
+- Map marker animations.
+- Favorite button feedback.
+- Add-to-listing transitions.
+- Chat message animations.
+- Notification animations.
+- Search result transitions.
+
+F. SPECIAL EXPERIENCES
+- Interactive 3D category cards.
+- Cinematic hero sections.
+- Depth-based parallax.
+- Animated background elements.
+- Selected 3D product experiences.
+
+PERFORMANCE RULES:
+
+- Do not animate every element simultaneously.
+- Use GPU-friendly transforms.
+- Lazy-load heavy experiences.
+- Dynamically import Three.js modules.
+- Optimize animation rendering.
+- Respect prefers-reduced-motion.
+- Reduce effects on low-powered devices.
+- Maintain excellent mobile performance.
+- Never sacrifice usability for animation.
+
+==================================================
+# 5. GLOBAL WEBSITE STRUCTURE
+==================================================
+
+Create a large multi-page platform.
+
+MAIN NAVIGATION:
+
+- Home.
+- Explore.
+- Categories.
+- Map.
+- How It Works.
+- Business.
+- Pricing.
+- Help Center.
+
+Header functionality:
+- Global search.
+- Location selector.
+- Language selector.
+- Theme selector.
+- Notifications.
+- Favorites.
+- Messages.
+- Sign in.
+- User profile.
+- Add Listing button.
+
+Create:
+- Desktop navigation.
+- Mobile navigation.
+- Mobile bottom navigation where appropriate.
+- Responsive mega menus.
+- Search overlay.
+- Notification panel.
+- User menu.
+
+==================================================
+# 6. RENTAL CATEGORY ECOSYSTEM
+==================================================
+
+Create independent categories and subcategories.
+
+CATEGORY 1 — RENTIFY HOME
+
+- Apartments.
+- Houses.
+- Villas.
+- Cottages.
+- Country houses.
+- Holiday homes.
+- Commercial properties.
+- Offices.
+- Shops.
+- Warehouses.
+- Meeting spaces.
+- Event venues.
+
+CATEGORY 2 — RENTIFY AUTO
+
+- Cars.
+- Premium cars.
+- Electric cars.
+- SUVs.
+- Minivans.
+- Trucks.
+- Motorcycles.
+- Scooters.
+- Bicycles.
+- Commercial vehicles.
+- Special vehicles.
+- Chauffeur services.
+
+CATEGORY 3 — RENTIFY TECH
+
+- Laptops.
+- Desktop computers.
+- Monitors.
+- Cameras.
+- Photography equipment.
+- Video cameras.
+- Drones.
+- Projectors.
+- Microphones.
+- Lighting equipment.
+- Gaming consoles.
+- Printers.
+- Household electronics.
+
+CATEGORY 4 — RENTIFY TOOLS
+
+- Construction tools.
+- Excavators.
+- Generators.
+- Concrete mixers.
+- Welding machines.
+- Industrial machinery.
+- Power tools.
+- Agricultural machinery.
+- Ladders.
+- Professional equipment.
+
+CATEGORY 5 — RENTIFY FASHION
+
+- Wedding dresses.
+- Suits.
+- Traditional clothing.
+- Designer clothing.
+- Bags.
+- Watches.
+- Accessories.
+- Special occasion outfits.
+
+CATEGORY 6 — RENTIFY EVENTS
+
+- Event furniture.
+- Sound systems.
+- Stage equipment.
+- LED screens.
+- Lighting systems.
+- Tents.
+- Wedding equipment.
+- Photo zones.
+- Decorations.
+- Conference equipment.
+
+CATEGORY 7 — RENTIFY SPORT
+
+- Bicycles.
+- Camping equipment.
+- Hiking equipment.
+- Ski equipment.
+- Fitness equipment.
+- Sports accessories.
+- Outdoor equipment.
+
+CATEGORY 8 — RENTIFY LIVING
+
+- Sofas.
+- Tables.
+- Chairs.
+- Beds.
+- Home appliances.
+- Kitchen appliances.
+- Interior furniture.
+- Temporary office furniture.
+
+CATEGORY 9 — RENTIFY SPACE
+
+- Coworking spaces.
+- Private offices.
+- Meeting rooms.
+- Conference rooms.
+- Studios.
+- Creative spaces.
+- Event spaces.
+
+CATEGORY 10 — RENTIFY STORAGE
+
+- Warehouses.
+- Storage units.
+- Containers.
+- Business storage.
+- Self-storage facilities.
+
+CATEGORY 11 — RENTIFY LIFESTYLE
+
+- Boats.
+- Yachts.
+- Outdoor recreation equipment.
+- Premium accessories.
+- Special experience rentals.
+
+CATEGORY 12 — RENTIFY BUSINESS
+
+- Corporate equipment.
+- Industrial equipment.
+- Business vehicles.
+- Office infrastructure.
+- Long-term asset rentals.
+- Enterprise rental services.
+
+Each category must have:
+- A dedicated landing page.
+- Category-specific search filters.
+- Relevant listing cards.
+- Category-specific listing fields.
+- Category-specific booking rules.
+- Appropriate images.
+- Sorting.
+- Pagination or infinite loading.
+- Mobile-friendly layouts.
+
+Build a flexible category configuration system rather than hardcoding every category separately.
+
+==================================================
+# 7. CINEMATIC HOMEPAGE
+==================================================
+
+Build an exceptional homepage.
+
+SECTION 1 — CINEMATIC HERO
+
+- Full-screen visual experience.
+- High-quality rental lifestyle photography or video.
+- Animated RENTIFY branding.
+- Large headline.
+- Premium subtitle.
+- Animated global search.
+- Category shortcuts.
+- Explore call-to-action.
+- Add Listing call-to-action.
+
+SECTION 2 — POPULAR CATEGORIES
+
+Create beautiful visual category cards.
+
+SECTION 3 — FEATURED RENTALS
+
+Display curated listings.
+
+SECTION 4 — RENTIFY NEAR YOU
+
+Location-based recommendations.
+
+SECTION 5 — HOW RENTIFY WORKS
+
+Explain the renter and owner journeys.
+
+SECTION 6 — RENTIFY AI
+
+Introduce the AI rental assistant.
+
+SECTION 7 — TRENDING RENTALS
+
+Display popular and trending listings.
+
+SECTION 8 — PREMIUM RENTALS
+
+Highlight selected premium listings.
+
+SECTION 9 — RENTIFY FOR BUSINESS
+
+Introduce enterprise services.
+
+SECTION 10 — TRUST AND PROTECTION
+
+Explain verification, secure booking and rental protection.
+
+SECTION 11 — OWNER OPPORTUNITIES
+
+Explain how people can earn income by renting out their assets.
+
+SECTION 12 — RENTIFY EXPRESS
+
+Introduce delivery services.
+
+SECTION 13 — CUSTOMER STORIES
+
+Real reviews only when available.
+
+SECTION 14 — RENTIFY STATISTICS
+
+Use real backend statistics. Never invent real-world platform metrics.
+
+SECTION 15 — BLOG AND GUIDES
+
+Rental education, advice and updates.
+
+SECTION 16 — NEWSLETTER
+
+Email subscription.
+
+SECTION 17 — PREMIUM FOOTER
+
+Complete navigation, support, social links and legal information.
+
+Use varied section layouts. Do not repeat the same card design throughout the page.
+
+==================================================
+# 8. GLOBAL SEARCH AND DISCOVERY
+==================================================
+
+Build a powerful search engine.
+
+Search across:
+- All categories.
+- Listings.
+- Locations.
+- Owners.
+- Businesses.
+
+Features:
+- Instant search suggestions.
+- Autocomplete.
+- Search history.
+- Popular searches.
+- Recently viewed listings.
+- Location search.
+- Date selection.
+- Category filters.
+- Price filters.
+- Rating filters.
+- Availability filters.
+- Condition filters.
+- Owner verification filters.
+- Delivery availability.
+- Sorting by relevance, price and popularity.
+
+Provide:
+- Search results page.
+- Map/list toggle.
+- Advanced filters.
+- Saved searches.
+- Clear filters.
+- Search result counts.
+- Loading states.
+- Empty states.
+
+==================================================
+# 9. ADVANCED LISTING DETAILS
+==================================================
+
+Every listing needs a dedicated detail page.
+
+Include:
+- Large image gallery.
+- Image zoom.
+- Video gallery.
+- 360-degree viewing when real panorama content exists.
+- Listing title.
+- Category.
+- Price.
+- Rental pricing unit.
+- Location.
+- Description.
+- Features.
+- Specifications.
+- Availability calendar.
+- Owner profile.
+- Owner verification status.
+- Reviews.
+- Rental conditions.
+- Deposit rules.
+- Cancellation policy.
+- Pickup information.
+- Delivery options.
+- Similar listings.
+- Share.
+- Favorite.
+- Report listing.
+
+Add a sticky booking panel on desktop and a mobile booking bar.
+
+Support category-specific specifications.
+
+Examples:
+
+For cars:
+- Brand.
+- Model.
+- Year.
+- Transmission.
+- Fuel type.
+- Seats.
+- Mileage conditions.
+- Driver requirements.
+
+For properties:
+- Bedrooms.
+- Bathrooms.
+- Area.
+- Floor.
+- Amenities.
+- Occupancy.
+- Check-in and check-out.
+
+For cameras:
+- Brand.
+- Model.
+- Resolution.
+- Lens compatibility.
+- Included accessories.
+
+For construction equipment:
+- Equipment type.
+- Capacity.
+- Operating conditions.
+- Operator availability.
+- Delivery options.
+
+==================================================
+# 10. SMART BOOKING ENGINE
+==================================================
+
+Build a complete booking workflow.
+
+Support:
+- Hourly rentals.
+- Daily rentals.
+- Weekly rentals.
+- Monthly rentals.
+- Custom rental periods.
+
+Booking flow:
+
+1. Select dates and times.
+2. Check availability.
+3. Select quantity or rental configuration.
+4. Add optional services.
+5. Review price breakdown.
+6. Review rental conditions.
+7. Submit booking request.
+8. Owner accepts, rejects or automatically confirms according to settings.
+9. Complete payment through an integrated provider.
+10. Receive booking confirmation.
+11. Manage rental.
+12. Complete return process.
+13. Submit review.
+
+Booking status examples:
+- Draft.
+- Pending.
+- Accepted.
+- Payment pending.
+- Confirmed.
+- Active.
+- Completed.
+- Cancelled.
+- Rejected.
+- Disputed.
+- Refunded.
+
+Prevent double bookings through backend availability validation and appropriate database constraints.
+
+Never rely only on frontend validation.
+
+Support:
+- Booking modifications.
+- Extensions.
+- Cancellation rules.
+- Refund workflows.
+- Deposit workflows.
+- Booking reminders.
+- Booking history.
+- Invoices and receipts.
+
+Never show a successful booking or payment before receiving confirmed backend or provider results.
+
+==================================================
+# 11. RENTIFY AI CENTER
+==================================================
+
+Create a premium AI-powered rental assistant.
+
+The assistant must support natural-language requests.
+
+Example:
+"I need a professional camera, microphone and stabilizer in Tashkent for two days, with a budget of 800,000 UZS."
+
+The AI should:
+- Understand the request.
+- Identify relevant categories.
+- Extract budget.
+- Extract dates.
+- Extract location.
+- Find matching listings.
+- Compare options.
+- Estimate total rental cost.
+- Explain additional fees.
+- Recommend alternatives.
+
+Additional AI tools:
+
+A. AI LISTING CREATOR
+- Generate listing titles.
+- Generate descriptions.
+- Suggest category.
+- Extract possible product specifications.
+- Suggest relevant tags.
+- Improve listing quality.
+
+B. AI PRICE ASSISTANT
+- Analyze comparable listings.
+- Suggest pricing ranges when reliable data exists.
+- Explain pricing factors.
+- Never claim a suggested price is guaranteed market value.
+
+C. AI IMAGE ASSISTANT
+- Help identify item categories.
+- Suggest missing listing information.
+- Detect possible image quality problems.
+- Warn about inconsistent or potentially misleading photos.
+
+D. AI MATCHING
+- Recommend listings.
+- Match preferences.
+- Suggest alternatives.
+- Learn from user-selected preferences with appropriate consent.
+
+E. AI BUSINESS ANALYST
+- Summarize rental performance.
+- Identify booking trends.
+- Suggest operational improvements.
+- Generate reports from authorized business data.
+
+AI responses must distinguish recommendations from verified availability, factual information and actual transactions.
+
+==================================================
+# 12. RENTIFY MAP EXPLORER
+==================================================
+
+Create an advanced map-based discovery experience.
+
+Use Mapbox, MapLibre or another appropriate mapping provider.
+
+Features:
+- Interactive map.
+- Listing markers.
+- Marker clustering.
+- Search by location.
+- Map/list view.
+- Location autocomplete.
+- Nearby rentals.
+- Radius search.
+- Region filters.
+- Category filters.
+- Price filters.
+- Selected listing preview.
+- Route and distance information where available.
+
+Do not invent coordinates.
+
+Do not display fake availability.
+
+Use real geographic data from the listing database.
+
+==================================================
+# 13. RENTIFY TRUST & PROTECTION
+==================================================
+
+Build a complete trust and safety system.
+
+Include:
+
+- Email verification.
+- Phone verification.
+- Identity verification integration.
+- Business verification.
+- Owner verification.
+- Listing moderation.
+- Suspicious activity reporting.
+- Fraud prevention workflows.
+- Secure document storage.
+- Rental contracts.
+- Digital handover reports.
+- Damage reporting.
+- Dispute management.
+- Account restrictions.
+- Moderation logs.
+
+Create clear verification statuses:
+- Unverified.
+- Verification pending.
+- Verified.
+- Rejected.
+- Suspended.
+
+Do not invent a verification status.
+
+Implement privacy-aware handling of identity documents and sensitive user data.
+
+==================================================
+# 14. RENTIFY SMART CONTRACTS
+==================================================
+
+Create a rental agreement workflow.
+
+Features:
+- Contract templates.
+- Owner and renter details.
+- Listing details.
+- Rental period.
+- Pricing.
+- Deposit terms.
+- Responsibilities.
+- Cancellation conditions.
+- Handover checklist.
+- Digital acceptance.
+- Downloadable document.
+- Contract history.
+
+Use legally reviewed templates before production.
+
+Electronic signatures must use a suitable provider or legally valid workflow in the relevant jurisdiction.
+
+Do not claim that an ordinary checkbox is a legally valid electronic signature.
+
+==================================================
+# 15. RENTIFY EXPRESS — DELIVERY NETWORK
+==================================================
+
+Build a delivery service module.
+
+Features:
+- Delivery address.
+- Pickup address.
+- Delivery time.
+- Delivery cost.
+- Delivery partner selection.
+- Delivery status.
+- Delivery tracking.
+- Return pickup.
+- Delivery history.
+- Partner dashboard.
+
+Possible statuses:
+- Requested.
+- Accepted.
+- Preparing.
+- Picked up.
+- In transit.
+- Delivered.
+- Return requested.
+- Returned.
+- Cancelled.
+
+Real-time tracking must use a real delivery provider or authorized location-sharing integration.
+
+==================================================
+# 16. RENTIFY EXCHANGE
+==================================================
+
+Create a peer-to-peer rental exchange module.
+
+Users can:
+- Create exchange offers.
+- Offer an asset.
+- Request another asset.
+- Propose exchange periods.
+- Compare exchange terms.
+- Communicate with other users.
+- Accept or reject exchange proposals.
+
+Provide clear exchange conditions and protection workflows.
+
+==================================================
+# 17. RENTIFY BUSINESS AND CORPORATE
+==================================================
+
+Create a professional enterprise portal.
+
+Features:
+- Organization profiles.
+- Multiple branches.
+- Team management.
+- Role permissions.
+- Asset inventory.
+- Rental requests.
+- Corporate bookings.
+- Recurring rentals.
+- Cost centers.
+- Expense reports.
+- Booking approvals.
+- Invoices.
+- Contract management.
+- Operational analytics.
+- API integrations.
+
+Support:
+- Small businesses.
+- Rental agencies.
+- Large rental companies.
+- Construction businesses.
+- Production companies.
+- Logistics companies.
+
+==================================================
+# 18. OWNER DASHBOARD
+==================================================
+
+Create a complete owner dashboard.
+
+Overview:
+- Total listings.
+- Active listings.
+- Pending bookings.
+- Confirmed bookings.
+- Active rentals.
+- Revenue.
+- Occupancy.
+- Reviews.
+
+Listings:
+- Create listing.
+- Edit listing.
+- Delete listing.
+- Pause listing.
+- Publish listing.
+- Manage availability.
+- Manage photos.
+- Manage prices.
+- Manage add-ons.
+
+Bookings:
+- Accept.
+- Reject.
+- Modify.
+- Cancel.
+- Complete.
+- View renter information.
+- Manage handover.
+- Handle disputes.
+
+Financial:
+- Revenue history.
+- Commission breakdown.
+- Payout status.
+- Refund history.
+- Invoices.
+- Statements.
+
+Analytics:
+- Listing views.
+- Conversion rate.
+- Popular items.
+- Occupancy.
+- Revenue trends.
+- Customer retention.
+
+==================================================
+# 19. USER DASHBOARD
+==================================================
+
+Create a sophisticated renter dashboard.
+
+Include:
+- Profile.
+- Personal information.
+- My bookings.
+- Current rentals.
+- Past rentals.
+- Upcoming rentals.
+- Favorites.
+- Saved searches.
+- Messages.
+- Notifications.
+- Payment history.
+- Invoices.
+- Rental documents.
+- Reviews.
+- Disputes.
+- Rewards.
+- Security settings.
+- Privacy settings.
+- Language settings.
+- Theme settings.
+
+Users must be able to switch between renter and owner capabilities where permitted.
+
+==================================================
+# 20. RENTIFY BUSINESS SUBSCRIPTIONS
+==================================================
+
+Build configurable subscription plans.
+
+FREE:
+- Basic listing allowance.
+- Standard visibility.
+- Basic owner dashboard.
+
+STARTER:
+- More listings.
+- Basic analytics.
+- Additional management features.
+
+PRO:
+- Promoted listings.
+- Advanced analytics.
+- Additional business tools.
+
+BUSINESS:
+- Team members.
+- Business dashboard.
+- Multiple listings.
+- Advanced reports.
+
+ENTERPRISE:
+- Custom limits.
+- Organization management.
+- API access where enabled.
+- Dedicated business integrations.
+
+Subscription prices, feature limits and commissions must be controlled through the admin system.
+
+Do not hardcode payment success.
+
+==================================================
+# 21. RENTIFY REWARDS
+==================================================
+
+Create a loyalty system.
+
+Include:
+- Points.
+- Membership levels.
+- Achievements.
+- Referral rewards.
+- Promotional offers.
+- Reward history.
+- Redeemable benefits.
+
+Use backend validation for all rewards and points.
+
+Prevent duplicate reward claims and abuse.
+
+==================================================
+# 22. MESSAGING AND NOTIFICATIONS
+==================================================
+
+Build a complete messaging system.
+
+Features:
+- One-to-one chat.
+- Owner-renter conversations.
+- Business conversations.
+- Image attachments.
+- Document attachments.
+- Booking context.
+- Message timestamps.
+- Read status.
+- Unread counters.
+- Notifications.
+- Conversation reporting.
+- Blocking and safety controls.
+
+Use real-time infrastructure where available.
+
+Notifications:
+- In-app.
+- Email.
+- Push notification support.
+- SMS integration where appropriate.
+
+Allow users to configure notification preferences.
+
+==================================================
+# 23. RENTIFY REVIEWS AND COMMUNITY
+==================================================
+
+Build:
+- Listing reviews.
+- Owner reviews.
+- Renter reviews where appropriate.
+- Star ratings.
+- Written feedback.
+- Photo attachments.
+- Verified booking indicators.
+- Review moderation.
+- Review responses.
+- Helpful votes.
+
+Only eligible users should be able to submit verified rental reviews.
+
+Create a community and rental tips section with:
+- User stories.
+- Rental guides.
+- Recommendations.
+- Experiences.
+- Comments.
+- Moderation.
+
+==================================================
+# 24. RENTIFY DEVELOPER PORTAL
+==================================================
+
+Create a developer platform for approved partners.
+
+Include:
+- API documentation.
+- API keys.
+- API usage.
+- Webhook configuration.
+- Integration status.
+- API logs.
+- Rate limits.
+- Developer onboarding.
+
+Protect API credentials and use server-side authorization.
+
+==================================================
+# 25. ADMIN CONTROL CENTER
+==================================================
+
+Create a powerful admin panel.
+
+ADMIN OVERVIEW:
+- Platform statistics.
+- User activity.
+- Listings.
+- Bookings.
+- Revenue.
+- Commission.
+- Subscriptions.
+- Disputes.
+- Reports.
+
+USER MANAGEMENT:
+- Search users.
+- View profiles.
+- Verify accounts.
+- Suspend accounts.
+- Restore accounts.
+- Manage permissions.
+
+LISTING MANAGEMENT:
+- Approve listings.
+- Reject listings.
+- Edit categories.
+- Moderate content.
+- Manage featured listings.
+- Handle reports.
+
+BOOKING MANAGEMENT:
+- View bookings.
+- Resolve booking issues.
+- Manage cancellation workflows.
+- View payment states.
+- Handle refunds through authorized provider workflows.
+
+FINANCIAL MANAGEMENT:
+- Commissions.
+- Payouts.
+- Subscriptions.
+- Transactions.
+- Refunds.
+- Financial reports.
+
+PLATFORM MANAGEMENT:
+- Categories.
+- Locations.
+- Content.
+- Banners.
+- Promotions.
+- Coupons.
+- Translation content.
+- Notification templates.
+- Theme configuration.
+- Feature flags.
+
+SECURITY:
+- Admin roles.
+- Permissions.
+- Audit logs.
+- Login history.
+- Moderation history.
+- Security events.
+
+Use strict role-based access control.
+
+Never expose admin functionality to ordinary users.
+
+==================================================
+# 26. PARTNER PORTALS
+==================================================
+
+Create dedicated portals for:
+
+- Property owners.
+- Car rental companies.
+- Equipment rental companies.
+- Delivery partners.
+- Service providers.
+- Rental agencies.
+
+Partners must only access their own authorized data.
+
+Allow configurable roles and permissions.
+
+==================================================
+# 27. INTERNATIONALIZATION
+==================================================
+
+Support three languages:
+
+1. Uzbek.
+2. Russian.
+3. English.
+
+The selected language must affect the entire application.
+
+Translate:
+- Navigation.
+- Pages.
+- Categories.
+- Filters.
+- Forms.
+- Validation.
+- Notifications.
+- Booking workflows.
+- Dashboards.
+- Admin panel.
+- Partner portals.
+- Emails.
+- Error messages.
+- Empty states.
+- Tooltips.
+- SEO metadata.
+
+Use a scalable internationalization solution such as next-intl.
+
+Avoid hardcoded interface strings.
+
+Use correct locale formatting for:
+- Dates.
+- Currency.
+- Numbers.
+- Addresses.
+
+Initially configure Uzbekistan as the primary market.
+
+Use UZS as the primary currency, with a future-ready multi-currency architecture.
+
+==================================================
+# 28. LIGHT AND DARK MODE
+==================================================
+
+Provide complete light and dark themes.
+
+Both modes must be professionally designed.
+
+Ensure:
+- Correct contrast.
+- Accessible colors.
+- Proper card surfaces.
+- Consistent forms.
+- Readable text.
+- Appropriate images.
+- Correct shadows and borders.
+
+Persist the user's selected theme appropriately.
+
+==================================================
+# 29. MOBILE EXPERIENCE
+==================================================
+
+The mobile experience must be excellent.
+
+Optimize for:
+- Mobile phones.
+- Tablets.
+- Laptops.
+- Desktop screens.
+
+Implement:
+- Responsive navigation.
+- Touch-friendly controls.
+- Mobile search.
+- Bottom navigation where appropriate.
+- Swipeable image galleries.
+- Responsive booking panels.
+- Mobile-friendly calendars.
+- Optimized map.
+- Responsive dashboards.
+
+Do not simply shrink the desktop design.
+
+Design mobile experiences intentionally.
+
+==================================================
+# 30. TECHNICAL ARCHITECTURE
+==================================================
+
+Inspect and preserve existing architecture if already established.
+
+For a new project, prefer:
+
+- Next.js App Router.
+- TypeScript.
+- Tailwind CSS.
+- Motion / Framer Motion.
+- GSAP where justified.
+- Three.js only for selected experiences.
+- next-intl.
+- TanStack Query.
+- Zustand when useful.
+- React Hook Form.
+- Zod.
+- Accessible UI primitives.
+- MapLibre or Mapbox.
+- PostgreSQL.
+- Prisma or Drizzle.
+- Secure authentication.
+- Object storage for media.
+- Appropriate payment integrations.
+
+Create a modular feature-based architecture.
+
+Separate:
+- Pages.
+- Components.
+- Layouts.
+- Business logic.
+- API clients.
+- Database access.
+- Validation.
+- Authentication.
+- Permissions.
+- Localization.
+- Animation utilities.
+- Shared types.
+- Tests.
+
+Use reusable components and clear naming.
+
+Do not create giant components containing the entire application.
+
+==================================================
+# 31. BACKEND AND DATABASE
+==================================================
+
+Create a scalable data architecture.
+
+Core entities should include:
+
+- User.
+- UserProfile.
+- Organization.
+- OrganizationMember.
+- Role.
+- Permission.
+- Category.
+- Subcategory.
+- Listing.
+- ListingImage.
+- ListingSpecification.
+- ListingAvailability.
+- ListingPriceRule.
+- ListingAddOn.
+- Booking.
+- BookingItem.
+- BookingStatusHistory.
+- Payment.
+- Refund.
+- Deposit.
+- Payout.
+- Invoice.
+- Review.
+- Favorite.
+- SavedSearch.
+- Conversation.
+- Message.
+- Notification.
+- Verification.
+- RentalContract.
+- HandoverReport.
+- Dispute.
+- DeliveryOrder.
+- Subscription.
+- Reward.
+- Promotion.
+- Coupon.
+- AuditLog.
+
+Implement appropriate:
+- Relationships.
+- Database indexes.
+- Unique constraints.
+- Validation.
+- Transactions.
+- Authorization.
+- Data retention policies.
+
+Prevent double booking through server-side availability checks and database-safe operations.
+
+Use secure file upload validation.
+
+Do not expose private documents publicly.
+
+==================================================
+# 32. PAYMENT ARCHITECTURE
+==================================================
+
+Design a provider-independent payment layer.
+
+Prepare for suitable local and international payment integrations.
+
+Potential providers should be selected after checking availability, business eligibility and current integration documentation.
+
+Payment functionality:
+- Checkout.
+- Payment initiation.
+- Provider callback/webhook verification.
+- Payment status.
+- Refund requests.
+- Refund status.
+- Commission calculation.
+- Owner payout records.
+- Receipts.
+- Transaction history.
+
+Never store raw card details.
+
+Never trust frontend payment success.
+
+Never mark an order paid without a verified provider result.
+
+If no provider credentials exist, provide a development sandbox clearly labeled as such.
+
+==================================================
+# 33. SECURITY AND PRIVACY
+==================================================
+
+Implement:
+- Secure authentication.
+- Authorization.
+- Role-based access.
+- Input validation.
+- Output sanitization.
+- Rate limiting.
+- CSRF protection where applicable.
+- Secure cookies.
+- Password hashing.
+- Secure file uploads.
+- API protection.
+- Webhook signature validation.
+- Audit logging.
+- Sensitive data protection.
+- Appropriate account deletion workflows.
+
+Never expose secrets in client-side code.
+
+Never store identity documents in publicly accessible locations.
+
+==================================================
+# 34. SEO AND PERFORMANCE
+==================================================
+
+Implement:
+- Dynamic metadata.
+- Open Graph.
+- Sitemap.
+- Robots configuration.
+- Canonical URLs.
+- Structured data where appropriate.
+- Localized SEO.
+- Optimized images.
+- Lazy loading.
+- Code splitting.
+- Caching.
+- Efficient database queries.
+- Error boundaries.
+- Loading states.
+- Accessible semantic HTML.
+
+Optimize Core Web Vitals.
+
+Avoid unnecessary JavaScript and oversized bundles.
+
+==================================================
+# 35. TESTING AND QUALITY ASSURANCE
+==================================================
+
+Test:
+- Registration.
+- Login.
+- Password recovery.
+- Listing creation.
+- Listing editing.
+- Search.
+- Filters.
+- Booking.
+- Availability.
+- Payment integration.
+- Cancellation.
+- Refund workflow.
+- Owner dashboard.
+- Renter dashboard.
+- Admin permissions.
+- Partner permissions.
+- Messaging.
+- Language switching.
+- Theme switching.
+- Mobile layouts.
+
+Use appropriate unit, integration and end-to-end tests.
+
+Fix errors before declaring a phase complete.
+
+==================================================
+# 36. IMPLEMENTATION ROADMAP
+==================================================
+
+Do not attempt to build the entire platform in one uncontrolled generation.
+
+Work in phases.
+
+PHASE 1 — PROJECT INSPECTION
+Inspect the project, architecture, current features and dependencies.
+
+PHASE 2 — DESIGN FOUNDATION
+Build the design system, typography, colors, global components and animation utilities.
+
+PHASE 3 — CINEMATIC HOMEPAGE
+Build the complete homepage and navigation.
+
+PHASE 4 — CATEGORY ECOSYSTEM
+Build category pages, listing cards and listing detail pages.
+
+PHASE 5 — SEARCH AND MAP
+Build search, filters, location discovery and map explorer.
+
+PHASE 6 — AUTHENTICATION
+Build registration, login, profile and account settings.
+
+PHASE 7 — LISTING MANAGEMENT
+Build listing creation, image uploads, editing and availability.
+
+PHASE 8 — BOOKING ENGINE
+Build booking calendar, booking workflow and pricing calculations.
+
+PHASE 9 — OWNER AND RENTER DASHBOARDS
+Build both dashboards.
+
+PHASE 10 — AI CENTER
+Build AI rental search and listing assistance.
+
+PHASE 11 — TRUST AND PROTECTION
+Build verification, contracts, handover reports and disputes.
+
+PHASE 12 — MESSAGING AND NOTIFICATIONS
+Build chat and notifications.
+
+PHASE 13 — EXPRESS AND EXCHANGE
+Build delivery and peer-to-peer exchange modules.
+
+PHASE 14 — BUSINESS PORTAL
+Build enterprise and partner management.
+
+PHASE 15 — REWARDS AND SUBSCRIPTIONS
+Build monetization and loyalty systems.
+
+PHASE 16 — ADMIN PANEL
+Build the complete administration center.
+
+PHASE 17 — DEVELOPER PORTAL
+Build API documentation and integration management.
+
+PHASE 18 — INTERNATIONALIZATION
+Complete Uzbek, Russian and English translations.
+
+PHASE 19 — PRODUCTION READINESS
+Security, performance, SEO, testing and deployment preparation.
+
+After each phase:
+- Review the code.
+- Test functionality.
+- Fix errors.
+- Check responsive behavior.
+- Check animations.
+- Check localization.
+- Preserve existing features.
+- Document remaining dependencies.
+
+==================================================
+# 37. STRICT DESIGN AND FUNCTIONALITY RULES
+==================================================
+
+NEVER:
+- Build only a homepage.
+- Use generic templates.
+- Create dead buttons.
+- Create broken navigation.
+- Invent real user reviews.
+- Invent booking confirmations.
+- Invent payment success.
+- Invent verification badges.
+- Invent live availability.
+- Use fake live tracking.
+- Leave major pages empty.
+- Leave translations incomplete.
+- Use random irrelevant images.
+- Add animations that destroy performance.
+- Expose private information.
+- Put all application code in one component.
+- Replace existing working features without justification.
+
+EVERY MAJOR PAGE MUST HAVE:
+- A complete visual design.
+- Responsive behavior.
+- Working interactions.
+- Loading states.
+- Error states.
+- Empty states.
+- Correct localization.
+- Consistent animation behavior.
+- Appropriate access control.
+
+==================================================
+# 38. FINAL PRODUCT STANDARD
+==================================================
+
+RENTIFY must feel like a premium international rental technology ecosystem.
+
+The experience should be:
+- Visually impressive.
+- Cinematic.
+- Fast.
+- Reliable.
+- Easy to use.
+- Secure.
+- Scalable.
+- Multilingual.
+- Mobile-first.
+- Business-ready.
+
+The platform must serve both individuals and professional rental companies.
+
+Do not optimize only for visual appearance.
+
+Build a real product with real application logic, reliable data structures, maintainable architecture and a clear production integration path.
+
+==================================================
+# 39. FIRST ACTION
+==================================================
+
+Start immediately.
+
+First inspect the entire existing project.
+
+Then provide a concise technical audit:
+1. What already exists.
+2. What is functional.
+3. What is incomplete.
+4. What needs improvement.
+5. Which architecture should be preserved.
+6. Which phase should be implemented next.
+
+After the audit, begin implementation.
+
+Do not stop at recommendations.
+
+Create actual files and functional components.
+
+If generation limits are reached, clearly state:
+- The completed work.
+- The files created or changed.
+- The remaining work.
+- The exact next task.
+
+Continue systematically until RENTIFY becomes a complete, polished rental ecosystem.
+
+**FINAL VISION:**
+
+RENTIFY is not just a website where people post rental advertisements.
+
+RENTIFY is the digital infrastructure for renting, managing and discovering assets — for individuals, businesses and organizations.
+
+Build it with the quality of a world-class technology company.

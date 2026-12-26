@@ -1,0 +1,6 @@
+{
+  "name": "RENTIFY",
+  "description": "Everything has a rental possibility. Cinematic multi-category rental ecosystem for properties, vehicles, cinema tech, machinery, spaces, and enterprise assets in Uzbekistan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
